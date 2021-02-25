@@ -18,6 +18,6 @@ Not every feature included with this plugin will be needed for my projects or yo
 
 If you would like to request development of a custom version of this plugin for your site, or to use as your own starter plugin, then contact Greg Sweet at [greg@ccdzine.com](mailto:greg@ccdzine.com).
 
-## Plugin Logo
+## Cover Image
 
-Anyone who wants to submit a replacement for the logo into which I put three minutes of effort is welcome to do so.
+Anyone who wants to submit a replacement for the plugin's cover image into which I put three minutes of effort is welcome to do so.
